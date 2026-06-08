@@ -1,0 +1,146 @@
+{
+  "MSFT": {
+    "name": "Microsoft Corporation",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "market_cap_usd_bn": 3220,
+    "executives": ["Satya Nadella - Chair and CEO", "Amy Hood - CFO", "Judson Althoff - Chief Commercial Officer"],
+    "description": "Microsoft builds software, cloud infrastructure, AI platforms, gaming products, and productivity applications for enterprises and consumers.",
+    "financials": {
+      "revenue_usd_bn": 245.1,
+      "revenue_growth_pct": 15.7,
+      "operating_margin_pct": 44.6,
+      "free_cash_flow_usd_bn": 74.1,
+      "cash_usd_bn": 80.0,
+      "debt_usd_bn": 97.9
+    },
+    "segments": {"Productivity and Business Processes": 82.6, "Intelligent Cloud": 87.9, "More Personal Computing": 74.6},
+    "recent_developments": ["Azure AI demand continues to outpace available capacity.", "Copilot is being embedded across Microsoft 365 and developer tools.", "Gaming segment expanded after Activision Blizzard integration."]
+  },
+  "AAPL": {
+    "name": "Apple Inc.",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "market_cap_usd_bn": 2980,
+    "executives": ["Tim Cook - CEO", "Luca Maestri - CFO", "Jeff Williams - COO"],
+    "description": "Apple designs iPhone, Mac, iPad, wearables, services, and an integrated consumer technology ecosystem.",
+    "financials": {
+      "revenue_usd_bn": 383.3,
+      "revenue_growth_pct": -2.8,
+      "operating_margin_pct": 29.8,
+      "free_cash_flow_usd_bn": 99.6,
+      "cash_usd_bn": 61.6,
+      "debt_usd_bn": 111.1
+    },
+    "segments": {"iPhone": 200.6, "Services": 85.2, "Mac": 29.4, "iPad": 28.3, "Wearables": 39.8},
+    "recent_developments": ["Services revenue remains the most resilient growth driver.", "Hardware demand has been uneven across regions.", "Management is emphasizing on-device AI and privacy."]
+  },
+  "TSLA": {
+    "name": "Tesla Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "market_cap_usd_bn": 580,
+    "executives": ["Elon Musk - CEO", "Vaibhav Taneja - CFO", "Tom Zhu - SVP Automotive"],
+    "description": "Tesla manufactures electric vehicles, energy storage systems, solar products, and autonomous driving software.",
+    "financials": {
+      "revenue_usd_bn": 96.8,
+      "revenue_growth_pct": 18.8,
+      "operating_margin_pct": 9.2,
+      "free_cash_flow_usd_bn": 4.4,
+      "cash_usd_bn": 29.1,
+      "debt_usd_bn": 9.6
+    },
+    "segments": {"Automotive": 82.4, "Energy generation and storage": 6.0, "Services and other": 8.4},
+    "recent_developments": ["Price reductions pressured automotive margins.", "Energy storage deployments are growing quickly.", "Autonomy strategy remains a major valuation driver and execution risk."]
+  },
+  "AMZN": {
+    "name": "Amazon.com Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Internet Retail",
+    "market_cap_usd_bn": 1870,
+    "executives": ["Andy Jassy - CEO", "Brian Olsavsky - CFO"],
+    "description": "Amazon operates global ecommerce, cloud infrastructure through AWS, advertising, subscriptions, and logistics platforms.",
+    "financials": {
+      "revenue_usd_bn": 574.8,
+      "revenue_growth_pct": 11.8,
+      "operating_margin_pct": 6.4,
+      "free_cash_flow_usd_bn": 36.8,
+      "cash_usd_bn": 86.8,
+      "debt_usd_bn": 135.6
+    },
+    "segments": {"AWS": 90.8, "North America": 352.8, "International": 131.2},
+    "recent_developments": ["AWS growth is reaccelerating as cloud optimization headwinds ease.", "Advertising has become a high-margin growth engine.", "Retail margins improved after fulfillment cost discipline."]
+  },
+  "GOOGL": {
+    "name": "Alphabet Inc.",
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "market_cap_usd_bn": 2150,
+    "executives": ["Sundar Pichai - CEO", "Ruth Porat - President and CIO"],
+    "description": "Alphabet operates Google Search, YouTube, Android, Google Cloud, and other AI-driven technology businesses.",
+    "financials": {
+      "revenue_usd_bn": 307.4,
+      "revenue_growth_pct": 8.7,
+      "operating_margin_pct": 27.4,
+      "free_cash_flow_usd_bn": 69.5,
+      "cash_usd_bn": 110.9,
+      "debt_usd_bn": 29.1
+    },
+    "segments": {"Google Services": 272.5, "Google Cloud": 33.1, "Other Bets": 1.5},
+    "recent_developments": ["Google Cloud continues moving toward stronger operating profitability.", "Search faces regulatory and AI disruption risks.", "Gemini is central to Alphabet's AI product strategy."]
+  },
+  "PLTR": {
+    "name": "Palantir Technologies Inc.",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "market_cap_usd_bn": 55,
+    "executives": ["Alex Karp - CEO", "David Glazer - CFO", "Shyam Sankar - CTO"],
+    "description": "Palantir provides data integration, ontology, analytics, and AI platforms for government and commercial customers.",
+    "financials": {
+      "revenue_usd_bn": 2.23,
+      "revenue_growth_pct": 16.8,
+      "operating_margin_pct": 5.4,
+      "free_cash_flow_usd_bn": 0.73,
+      "cash_usd_bn": 3.7,
+      "debt_usd_bn": 0.2
+    },
+    "segments": {"Government": 1.22, "Commercial": 1.01},
+    "recent_developments": ["Commercial demand improved after AIP bootcamps.", "Valuation remains sensitive to AI growth expectations.", "Some commentary questions sustainability of government contract concentration."]
+  },
+  "NVDA": {
+    "name": "NVIDIA Corporation",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "market_cap_usd_bn": 2850,
+    "executives": ["Jensen Huang - Founder and CEO", "Colette Kress - CFO"],
+    "description": "NVIDIA designs GPUs, networking, systems, and software platforms used in AI training, inference, gaming, visualization, automotive, and robotics.",
+    "financials": {
+      "revenue_usd_bn": 60.9,
+      "revenue_growth_pct": 126.0,
+      "operating_margin_pct": 54.1,
+      "free_cash_flow_usd_bn": 27.0,
+      "cash_usd_bn": 26.0,
+      "debt_usd_bn": 11.1
+    },
+    "segments": {"Data Center": 47.5, "Gaming": 10.4, "Professional Visualization": 1.6, "Automotive": 1.1},
+    "recent_developments": ["Data Center revenue surged on accelerated computing demand.", "Supply constraints and customer concentration remain watch items.", "Blackwell platform transition is central to forward growth."]
+  },
+  "JPM": {
+    "name": "JPMorgan Chase & Co.",
+    "sector": "Financial Services",
+    "industry": "Banks - Diversified",
+    "market_cap_usd_bn": 580,
+    "executives": ["Jamie Dimon - Chairman and CEO", "Jeremy Barnum - CFO"],
+    "description": "JPMorgan Chase is a diversified bank with consumer banking, commercial banking, investment banking, markets, and asset management businesses.",
+    "financials": {
+      "revenue_usd_bn": 162.4,
+      "revenue_growth_pct": 22.0,
+      "operating_margin_pct": 39.0,
+      "free_cash_flow_usd_bn": 42.0,
+      "cash_usd_bn": 624.0,
+      "debt_usd_bn": 430.0
+    },
+    "segments": {"Consumer and Community Banking": 70.0, "Commercial and Investment Bank": 68.0, "Asset and Wealth Management": 20.0},
+    "recent_developments": ["Net interest income benefited from higher rates.", "Credit normalization is being monitored.", "Capital rules and deposit competition are major sector themes."]
+  }
+}

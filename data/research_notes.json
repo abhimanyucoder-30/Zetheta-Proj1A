@@ -1,0 +1,9 @@
+[
+  {"ticker": "MSFT", "source_type": "filing", "reliability": 0.95, "content": "Microsoft's cloud and AI strategy is supported by Azure, enterprise distribution, and operating leverage. Key risks include AI infrastructure capex, cybersecurity, and regulatory scrutiny."},
+  {"ticker": "AAPL", "source_type": "earnings", "reliability": 0.82, "content": "Apple's earnings profile is defined by iPhone cyclicality, high-margin services, buybacks, and an ecosystem strategy that defends retention."},
+  {"ticker": "TSLA", "source_type": "news", "reliability": 0.66, "content": "Tesla faces margin pressure from EV price competition, but energy storage and autonomy create upside scenarios. Regulatory scrutiny of driver-assistance systems remains material."},
+  {"ticker": "AMZN", "source_type": "earnings", "reliability": 0.82, "content": "Amazon's AWS segment has stronger margins than retail and is strategically important for AI workloads. Advertising is increasingly relevant to consolidated profitability."},
+  {"ticker": "GOOGL", "source_type": "filing", "reliability": 0.95, "content": "Alphabet's cloud business is scaling while search and advertising remain the cash engine. AI competition and antitrust remedies are core risks."},
+  {"ticker": "PLTR", "source_type": "synthesis", "reliability": 0.78, "content": "Palantir can show strong reported growth and free cash flow while still drawing negative news coverage due to valuation concerns, customer concentration, and debate over AI monetization durability."},
+  {"ticker": "NVDA", "source_type": "filing", "reliability": 0.95, "content": "NVIDIA's data center business has transformed the company into an AI infrastructure leader. The biggest analytical tension is exceptional demand versus cyclicality, customer concentration, and export controls."}
+]

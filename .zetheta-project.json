@@ -1,0 +1,22 @@
+{
+  "intern_identifier": "elayathabhimanyu@gmail.com",
+  "intern_name": "Abhimanyu Manojawas",
+  "intern_email": "elayathabhimanyu@gmail.com",
+  "project_code": "1A",
+  "project_title": "Autonomous Financial Research Agent with Multi-Source Synthesis",
+  "submission_type": "github",
+  "submission_date": "2026-06-08T00:00:00Z",
+  "tech_stack": ["Python", "Hybrid Plan-and-Execute Agent", "Local Vector Memory", "SEC EDGAR API Ready", "Financial Data API Ready"],
+  "duration_days": 15,
+  "github_repo_url": "https://github.com/ZethetaIntern/Project1A-YourName-AutonomousFinancialResearchAgent",
+  "assessment_criteria": {
+    "architecture_design": true,
+    "tool_orchestration": true,
+    "memory_system": true,
+    "error_handling": true,
+    "evaluation_framework": true,
+    "research_output_quality": true,
+    "code_quality": true,
+    "documentation": true
+  }
+}
