@@ -60,9 +60,17 @@ class ResearchAgent:
             "title": synthesis["title"],
             "scope_and_assumptions": assumptions or ["The query was specific enough to proceed without extra assumptions."],
             "executive_summary": synthesis["executive_summary"],
+            "investment_thesis": synthesis["investment_thesis"],
             "key_findings": synthesis["key_findings"],
+            "financial_summary": synthesis["financial_summary"],
+            "segment_analysis": synthesis["segment_analysis"],
+            "management_commentary": synthesis["management_commentary"],
             "risk_assessment": synthesis["risk_assessment"],
+            "conflict_resolution": synthesis["conflict_resolution"],
             "analytical_threads": synthesis["analytical_threads"],
+            "valuation_and_scenario_notes": synthesis["valuation_and_scenario_notes"],
+            "recommendations": synthesis["recommendations"],
+            "confidence_notes": synthesis["confidence_notes"],
             "data_limitations": self._data_limitations(trace, degraded_steps),
             "methodology": [
                 "Hybrid Plan-and-Execute loop.",
@@ -86,14 +94,16 @@ class ResearchAgent:
         for ticker in tickers:
             plan.append(self._step("company_profile", {"ticker": ticker}, "Establish business model and management context."))
             plan.append(self._step("financial_data_api", {"ticker": ticker, "statement_type": "summary", "period": "annual", "years": 3}, "Pull structured financials for quantitative grounding."))
-            if analysis.query_type in {"risk_assessment", "peer_comparison", "full_report"}:
+            if analysis.query_type in {"risk_assessment", "peer_comparison", "full_report", "contradiction_analysis"}:
                 plan.append(self._step("sec_filing_search", {"ticker": ticker, "filing_type": "10-K", "year": 2025}, "Anchor risk and segment analysis in official disclosure."))
-            if analysis.query_type in {"earnings_analysis", "risk_assessment", "peer_comparison", "full_report"}:
+            if analysis.query_type in {"earnings_analysis", "risk_assessment", "peer_comparison", "full_report", "contradiction_analysis"}:
                 plan.append(self._step("earnings_transcript", {"ticker": ticker, "quarter": "Q4", "year": 2025}, "Capture management commentary and Q&A themes."))
             plan.append(self._step("news_sentiment", {"query": ticker, "num_articles": 6, "lookback_days": 45}, "Assess recent market narrative and contradiction risk."))
-        if analysis.query_type == "peer_comparison":
+        if analysis.query_type in {"peer_comparison", "contradiction_analysis", "full_report"}:
             for ticker in tickers[:1]:
                 plan.append(self._step("peer_comparison", {"ticker": ticker, "num_peers": 4, "metrics": ["revenue_growth_pct", "operating_margin_pct", "free_cash_flow_usd_bn"]}, "Normalize against relevant peers."))
+        if analysis.query_type == "contradiction_analysis":
+            plan.append(self._step("fact_checker", {"claim": f"{tickers[0]} shows strong growth but negative news coverage may still be justified.", "sources": ["financial_data_api", "news_sentiment", "sec_filing_search"]}, "Verify the central contradictory claim instead of accepting either side at face value."))
         if analysis.query_type == "full_report":
             plan.append(self._step("calculation_engine", {"calculation_type": "simple_dcf", "inputs": {"free_cash_flow": 27.0, "growth_rate": 0.18, "discount_rate": 0.11, "terminal_growth": 0.03}}, "Add valuation sensitivity with transparent assumptions."))
         return plan

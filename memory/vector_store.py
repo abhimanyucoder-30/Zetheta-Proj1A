@@ -21,10 +21,14 @@ class LocalVectorStore:
 
     def _load(self) -> None:
         if self.path.exists():
-            self._documents = json.loads(self.path.read_text(encoding="utf-8"))
+            try:
+                loaded = json.loads(self.path.read_text(encoding="utf-8"))
+                self._documents = loaded if isinstance(loaded, list) else []
+            except json.JSONDecodeError:
+                self._documents = self._seed_documents()
+                self._persist()
         else:
-            seed = Path("data/research_notes.json")
-            self._documents = json.loads(seed.read_text(encoding="utf-8")) if seed.exists() else []
+            self._documents = self._seed_documents()
             self._persist()
 
     def _persist(self) -> None:
@@ -50,6 +54,11 @@ class LocalVectorStore:
 
     def all_documents(self) -> list[dict[str, Any]]:
         return list(self._documents)
+
+    @staticmethod
+    def _seed_documents() -> list[dict[str, Any]]:
+        seed = Path("data/research_notes.json")
+        return json.loads(seed.read_text(encoding="utf-8")) if seed.exists() else []
 
     @staticmethod
     def _terms(text: str) -> set[str]:
